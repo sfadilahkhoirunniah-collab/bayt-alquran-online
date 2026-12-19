@@ -1,0 +1,75 @@
+{
+  "profil": {
+    "nama": "Bayt Al-Quran Online",
+    "arab": "بيت القرآن أونلاين",
+    "yayasan": "Bayt Al-Quran Online",
+    "id": "BAQ-2026-01",
+    "kota": "Indonesia",
+    "kontak": ""
+  },
+  "periode": {
+    "tahun": "2026/2027",
+    "semester": "Ganjil"
+  },
+  "pengajar": [
+    { "nama": "Kak Fadhilah", "role": "Pengajar Privat" },
+    { "nama": "Mery", "role": "Pengajar Privat" },
+    { "nama": "Kak Titin", "role": "Pengajar Privat" },
+    { "nama": "Teh Erni", "role": "Pengajar Privat" },
+    { "nama": "Kak Amel", "role": "Pengajar Privat" },
+    { "nama": "Kak Angelina", "role": "Pengajar Privat" },
+    { "nama": "Hamzah", "role": "Muhaffizh / Privat" },
+    { "nama": "Kak Rina", "role": "Pengajar Reguler / Grup" }
+  ],
+  "santri": [
+    {
+      "id": 1,
+      "nama": "Kak Deraya",
+      "kelas": "Privat — Kak Fadhilah",
+      "target": "Juz 30 (An-Naba s.d. An-Nas)",
+      "predikat": "Mumtaz",
+      "hafalan": 95,
+      "tahsin": 92,
+      "catatan": "Makhraj sangat baik dan lancar",
+      "siap": true
+    },
+    {
+      "id": 2,
+      "nama": "Umm Sri H",
+      "kelas": "Privat — Kak Fadhilah",
+      "target": "Tahsin Dasar & Juz 30",
+      "predikat": "Jayyid Jiddan",
+      "hafalan": 88,
+      "tahsin": 86,
+      "catatan": "Konsisten murojaah",
+      "siap": true
+    },
+    {
+      "id": 3,
+      "nama": "Nizam",
+      "kelas": "Privat — Hamzah",
+      "target": "Juz 29",
+      "predikat": "Jayyid Jiddan",
+      "hafalan": 90,
+      "tahsin": 89,
+      "catatan": "Perhatikan hukum mad pada ayat panjang",
+      "siap": false
+    },
+    {
+      "id": 4,
+      "nama": "Kak Tata",
+      "kelas": "Reguler Grup — Kak Rina",
+      "target": "Jilid 4 / Tahsin",
+      "predikat": "Jayyid",
+      "hafalan": 82,
+      "tahsin": 85,
+      "catatan": "Aktif dalam halaqah mingguan",
+      "siap": false
+    }
+  ],
+  "komponen": [
+    { "nama": "Kelancaran Hafalan", "bobot": 40 },
+    { "nama": "Tajwid & Makharijul Huruf", "bobot": 35 },
+    { "nama": "Adab & Kehadiran", "bobot": 25 }
+  ]
+}
