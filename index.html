@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bayt Al-Quran Online — Portal Kelas & Dasbor Tahfidz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --teal: #0f5c55;
+      --teal-dark: #093d38;
+      --teal-soft: #e6f3f1;
+      --gold: #e5a93c;
+      --gold-soft: #fff7e6;
+      --bg: #f4f8f7;
+      --card: #ffffff;
+      --text: #132826;
+      --muted: #566e6b;
+      --border: #dce8e6;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Plus Jakarta Sans", sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 18px; }
+
+    /* Header */
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
+    .brand img {
+      width: 38px;
+      height: 38px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--teal-soft);
+    }
+    .brand-name { font-weight: 800; font-size: 0.98rem; color: var(--teal-dark); }
+    .brand-sub { font-size: 0.72rem; color: var(--muted); display: block; }
+
+    .nav-links { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .nav-links a { text-decoration: none; font-size: 0.86rem; font-weight: 600; color: var(--muted); }
+    .nav-links a:hover { color: var(--teal-dark); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .btn-primary { background: var(--teal); color: #fff; }
+    .btn-primary:hover { background: var(--teal-dark); }
+    .btn-gold { background: var(--gold); color: var(--text); }
+    .btn-outline { background: var(--card); color: var(--teal-dark); border-color: var(--border); }
+
+    /* Hero */
+    .hero { padding: 40px 0 24px; }
+    .hero-card {
+      background: linear-gradient(135deg, var(--teal-dark) 0%, var(--teal) 100%);
+      color: #fff;
+      border-radius: 20px;
+      padding: 32px 26px;
+      display: grid;
+      gap: 16px;
+    }
+    .pill {
+      display: inline-block;
+      width: fit-content;
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--gold-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+    .hero h1 { font-size: clamp(1.55rem, 3.6vw, 2.3rem); font-weight: 800; line-height: 1.2; }
+    .hero p { color: #e2f1ef; max-width: 680px; font-size: 0.96rem; }
+    .hero-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
+
+    /* Sections */
+    section { padding: 20px 0; }
+    .section-title { font-size: 1.15rem; font-weight: 800; color: var(--teal-dark); margin-bottom: 12px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .card h3 { font-size: 0.98rem; font-weight: 800; color: var(--teal-dark); margin-bottom: 6px; }
+    .card p, .card li { font-size: 0.88rem; color: var(--muted); }
+    .card ul { padding-left: 18px; margin-top: 6px; }
+
+    .rules-box {
+      background: var(--teal-soft);
+      border: 1px solid #c7dfdb;
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .rules-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 18px; margin-top: 10px; }
+    .rule-item { font-size: 0.88rem; color: var(--text); }
+    .rule-item strong { color: var(--teal-dark); }
+
+    footer {
+      margin-top: 28px;
+      padding: 22px 0 34px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.84rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 820px) {
+      .grid-3, .grid-2, .rules-list { grid-template-columns: 1fr; }
+      .hero-card { padding: 24px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./index.html">
+        <img src="./assets/logo-bayt.png" alt="Logo Bayt Al-Quran Online" onerror="this.style.display='none'" />
+        <div>
+          <span class="brand-name">Bayt Al-Quran Online</span>
+          <span class="brand-sub">Ngaji • Tahsin • Tahfidz</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#program">Program</a>
+        <a href="#aturan">Aturan Kelas</a>
+        <a class="btn btn-primary" href="./tahfidz.html">Buka Dasbor Tahfidz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <span class="pill">Portal Resmi Lembaga</span>
+        <h1>Belajar Al-Quran Terstruktur dengan Sertifikat Capaian</h1>
+        <p>
+          Pusat informasi program, ketentuan halaqah, serta akses cepat ke dasbor setoran, kenaikan juz/jilid,
+          dan cetak sertifikat PDF untuk santri maupun pengajar.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="./tahfidz.html">Masuk ke Dasbor Tahfidz</a>
+          <a class="btn btn-outline" href="#aturan">Lihat Aturan Kelas</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="program">
+      <h2 class="section-title">Program Kelas</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Ngaji & Iqra Dasar</h3>
+          <p>Pengenalan huruf hijaiyah, tanda baca, dan kelancaran membaca bertahap sesuai kemampuan peserta.</p>
+        </article>
+        <article class="card">
+          <h3>Tahsin & Tajwid</h3>
+          <p>Perbaikan makharijul huruf, sifat huruf, hukum bacaan, serta evaluasi setoran rutin bersama pengajar.</p>
+        </article>
+        <article class="card">
+          <h3>Tahfidz & Murojaah</h3>
+          <p>Pendampingan hafalan baru, murojaah berkala, kenaikan juz/jilid, dan penerbitan sertifikat kelulusan.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Format Pembelajaran</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Kelas Privat (1-on-1)</h3>
+          <ul>
+            <li>Fokus penuh pada target hafalan atau perbaikan bacaan individu.</li>
+            <li>Penyesuaian ritme setoran dan jadwal sesuai kesepakatan di grup koordinasi.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Kelas Kelompok / Halaqah</h3>
+          <ul>
+            <li>Belajar bersama dalam satu rombongan dengan target kurikulum terukur.</li>
+            <li>Saling menyimak dan menjaga konsistensi murojaah mingguan.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="aturan">
+      <div class="rules-box">
+        <h2 class="section-title" style="margin-bottom: 4px;">Ketentuan Operasional Kelas</h2>
+        <div class="rules-list">
+          <div class="rule-item"><strong>Koordinasi Jadwal:</strong> Perubahan jam dan konfirmasi kelas disampaikan di grup kelas agar terpantau.</div>
+          <div class="rule-item"><strong>Pengingat Kelas:</strong> Pengingat sesi dikirim sekitar 30 menit sebelum kelas dimulai.</div>
+          <div class="rule-item"><strong>Izin / Absen:</strong> Pemberitahuan berhalangan hadir minimal 60 menit sebelum jadwal sesi.</div>
+          <div class="rule-item"><strong>Batas Evaluasi Harian:</strong> Catatan progres harian maksimal 5 halaman per sesi agar tetap fokus.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;width:100%;flex-wrap:wrap;gap:10px;">
+      <span>© Bayt Al-Quran Online</span>
+      <a href="./tahfidz.html" style="color:var(--teal-dark);font-weight:700;text-decoration:none;">Akses Dasbor & Sertifikat →</a>
+    </div>
+  </footer>
+</body>
+</html>
